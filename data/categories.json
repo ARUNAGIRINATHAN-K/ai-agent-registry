@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T08:20:51.247Z",
+  "generatedAt": "2026-11-29T19:46:23.080Z",
   "source": "README.md",
   "totalCategories": 32,
   "categories": [
@@ -136,7 +136,7 @@
     {
       "name": "Local and Self-Hosted AI",
       "slug": "local-and-self-hosted-ai",
-      "count": 11
+      "count": 12
     },
     {
       "name": "AI Governance and Compliance",
