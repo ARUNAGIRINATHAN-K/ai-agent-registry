@@ -758,6 +758,7 @@ Platforms for building, deploying, and scaling voice-based AI agents across call
 - [Bland AI](https://www.bland.ai/) `🌱` `[Cloud]` `[Voice]` - Automates outbound phone calls at scale with SOC2 and HIPAA compliance and CRM integration.
 - [Deepgram](https://deepgram.com) `🌱` `[Cloud]` `[Pipeline]` - Sub-300ms speech-to-text and text-to-speech APIs purpose-built for real-time voice agent pipelines.
 - [ElevenLabs](https://elevenlabs.io) `🌱` `[Cloud]` `[RAG]` - Industry- voice AI with 75ms latency, Conversational AI 2.0, RAG, and HIPAA compliance.
+- [Genaya](https://www.genaya.com) `🔬` `[Cloud]` `[Voice]` - Answers calls, texts and chats as an AI receptionist for service businesses, with scheduling, CRM and invoicing.
 - [HeyGen](https://www.heygen.com) `🌱` `[Cloud]` `[IDE]` - Creates AI talking avatars with voice cloning and lip-sync for video-based agent interactions.
 - [Hermes](https://www.buildwithhermes.com) `🌱` `[Cloud]` `[Voice]` - White-label voice agent platform for agencies, bundling telephony, CRM, campaign orchestration, and usage billing so one team can run agents for many client brands.
 - [PlaceCall](https://voygr.tech/placecall/) `🔬` `[Cloud]` `[MCP]` - Places outbound phone calls to US businesses for AI agents over MCP or REST, returning outcome and transcript.
