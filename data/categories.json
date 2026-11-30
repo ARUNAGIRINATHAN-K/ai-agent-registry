@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T09:28:37.708Z",
+  "generatedAt": "2026-11-30T09:42:08.293Z",
   "source": "README.md",
   "totalCategories": 32,
   "categories": [
@@ -26,7 +26,7 @@
     {
       "name": "Agent Communication Protocols",
       "slug": "agent-communication-protocols",
-      "count": 27
+      "count": 30
     },
     {
       "name": "Browser and Computer Use Agents",
@@ -36,7 +36,7 @@
     {
       "name": "Agent Tooling and Infrastructure",
       "slug": "agent-tooling-and-infrastructure",
-      "count": 35
+      "count": 34
     },
     {
       "name": "Low and No-Code Builders",
@@ -111,7 +111,7 @@
     {
       "name": "Deep Research Agents",
       "slug": "deep-research-agents",
-      "count": 10
+      "count": 9
     },
     {
       "name": "Prompt-to-App Builders",
