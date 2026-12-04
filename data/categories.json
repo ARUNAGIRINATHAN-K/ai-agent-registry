@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:46:37.256Z",
+  "generatedAt": "2026-12-04T14:48:10.611Z",
   "source": "README.md",
   "totalCategories": 32,
   "categories": [
@@ -106,7 +106,7 @@
     {
       "name": "Voice Agent Platforms",
       "slug": "voice-agent-platforms",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Deep Research Agents",
