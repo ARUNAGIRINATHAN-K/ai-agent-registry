@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:45:35.566Z",
+  "generatedAt": "2026-12-04T14:46:37.256Z",
   "source": "README.md",
   "totalCategories": 32,
   "categories": [
@@ -81,7 +81,7 @@
     {
       "name": "Agent Communication",
       "slug": "agent-communication",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Data Pipeline and Workflow",
