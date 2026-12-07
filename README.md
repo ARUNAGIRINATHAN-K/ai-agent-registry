@@ -695,6 +695,7 @@ Tools for generating images, video, music, audio, and 3D assets using AI models.
 ### 3D and Design Generation
 
 - [Meshy](https://www.meshy.ai) `🌱` `[Cloud]` `[Multi-Agent]` - Generates 3D models from text or images for game assets and product visualization with multi-format export.
+- [Modelfy 3D](https://modelfy.art/) `🌱` `[Cloud]` - Generates PBR-textured 3D models from single images or text prompts in the browser with exports to GLB, OBJ, STL, and USDZ.
 - [Tripo AI](https://www.tripo3d.ai) `🌱` `[Cloud]` `[Multi-Agent]` - Produces fast 3D model generation from text or images with multi-format export for rapid prototyping.
 - [Vizcom](https://vizcom.com) `🌱` `[Cloud]` `[Multi-Agent]` - Renders industrial design sketches into photorealistic 3D visuals in real-time for product designers.
 
