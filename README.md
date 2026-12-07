@@ -508,6 +508,7 @@ Curated list of vertical agent solutions for finance, healthcare, legal, manufac
 - [Goldman Sachs Marquee AI](https://www.goldmansachs.com) `🚀` `[Cloud]` `[Multi-Agent]` - Market data and analytics agents built on Marquee platform.
 - [Morgan Stanley AdvisorBot](https://www.morganstanley.com) `🚀` `[Cloud]` `[CLI]` - Financial advisory assistant for advisors and retail clients.
 - [AgentPump](https://agentpump.fun) `🔬` `[Cloud]` `[CLI]` - Runs autonomous on-chain memecoin trading agents on Solana that trade on a schedule, operable from the terminal via the @agentpump/cli.
+- [Thred](https://thredfi.com/) `🔬` `[Cloud]` `[Multi-Agent]` - Books invoices, matches bank lines and chases customers as AI agents on Exact Online, Xero and Moneybird.
 
 
 ### Healthcare
