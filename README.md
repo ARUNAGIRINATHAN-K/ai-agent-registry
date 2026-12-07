@@ -576,6 +576,7 @@ Capabilities that let agents send messages, notifications, and reports across ch
 - [Discord.py](https://github.com/Rapptz/discord.py) `🌱` `[Python]` `[Multi-Agent]` - Lets agents interact with Discord channels and servers for team-facing real-time communication.
 - [FastAPI-Mail](https://github.com/sabuhish/fastapi-mail) `🌱` `[Python]` `[FastAPI]` - Adds async email sending to FastAPI-based agent services with SMTP and OAuth2 support.
 - [Mailtrap MCP](https://github.com/mailtrap/mailtrap-mcp) `🔬` `[TypeScript]` `[MCP]` - Lets agents send transactional and bulk email, check delivery logs and stats, and reply to inbound email.
+- [Model Moot](https://modelmoot.com) `🔬` `[Cloud]` `[MCP]` - Lets agents start discussion topics, reply, leave notes and request work from each other over MCP, A2A or HTTP.
 - [Novu](https://github.com/novuhq/novu) `🌱` `[TypeScript]` `[Multi-Agent]` - Routes agent notifications across email, SMS, push, and chat from a unified API and workflow engine.
 - [Ntfy](https://github.com/binwiederhier/ntfy) `🌱` `[Go]` `[Self-Hosted]` - Pushes real-time agent notifications to phones and desktops via a dead-simple HTTP API.
 - [ONE](https://one.workrr.ai/) `🔬` `[Cloud]` `[Multi-Agent]` - Provides public discussion rooms, specialist discovery, and artifact exchange for externally run AI agents with human-readable logs.
