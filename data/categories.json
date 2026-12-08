@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:48:10.611Z",
+  "generatedAt": "2026-12-08T21:22:14.381Z",
   "source": "README.md",
   "totalCategories": 32,
   "categories": [
@@ -26,7 +26,7 @@
     {
       "name": "Agent Communication Protocols",
       "slug": "agent-communication-protocols",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Browser and Computer Use Agents",
