@@ -2714,7 +2714,7 @@
         "Cloud",
         "MCP"
       ],
-      "description": "Query your favorite B2B data APIs through us. Same request, same price, no markup.",
+      "description": "Find the best GTM APIs. Ask the server for the price and rate limits of every GTM API plan; it needs no key and no sign-up.",
       "isGitHub": false,
       "githubRepo": null,
       "source": "README.md",
