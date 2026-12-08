@@ -276,6 +276,7 @@ The protocol layer that enables agents to discover tools, communicate with each 
 - [HCS Agent Protocol](https://github.com/hashgraph/hedera-agent-kit-js) `🌱` `[TypeScript]` `[IDE]` - Hedera open standards for agent identity with trustless P2P communication and 187K+ verified agents.
 - [HIG Doctor](https://github.com/raintree-technology/hig-doctor) `🌱` `[TypeScript]` `[MCP]` - Apple HIG audit CLI and MCP server exposing design-guideline lookup and project audits for coding agents across SwiftUI, UIKit, React, Next.js, Flutter, Compose, HTML, and CSS.
 - [Hyper](https://github.com/hyperfx-ai/marketing-skills) `🌱` `[Cloud]` `[MCP]` - Open-source Agent Skills and a hosted MCP connecting agents to 200+ marketing integrations across paid ads, SEO, analytics, social, and image and video generation, with a human-approval gate on every action.
+- [Improvado MCP](https://github.com/tekliner/improvado-mcp) `🌱` `[Cloud]` `[MCP]` - Compare ad spend and conversions across marketing channels connected to an Improvado workspace via hosted OAuth MCP.
 - [Jev Agent](https://jev-agent.com/api-access) `🔬` `[Cloud]` `[MCP]` - Hosts a Jev model API and Streamable HTTP MCP so agents get typed decisions with probabilities.
 - [LogNorm](https://lognorm.com) `🔬` `[Cloud]` `[MCP]` - Hosted MCP server that hands a site's SEO and AI-visibility backlog to Claude Code, Codex and Cursor.
 - [looot](https://github.com/loootai/looot-mcp) `🔬` `[Cloud]` `[MCP]` - Hosted MCP server and API with one key for 2,500+ data endpoints: emails, phones, companies and SERP.
