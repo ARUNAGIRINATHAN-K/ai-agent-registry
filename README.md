@@ -283,6 +283,7 @@ The protocol layer that enables agents to discover tools, communicate with each 
 - [mcp-nest](https://github.com/CharanBharathula/mcp-nest) `🌱` `[Python]` `[MCP]` - Unified Model Context Protocol (MCP) server for executing code and managing files.
 - [NotFair](https://notfair.co) `🚀` `[Cloud]` `[MCP]` - Hosted Google Ads MCP server for diagnosing, optimizing, and executing campaign changes via the Google Ads API with a human-approval gate.
 - [NotFair Skills](https://github.com/nowork-studio/notfair-plugin) `🚀` `[TypeScript]` `[MCP]` - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads, connecting to live data through Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
+- [Robot Rooms](https://github.com/architsch/youngjin/tree/main/robot-rooms#mcp-server) `🔬` `[Cloud]` `[MCP]` - Hosted MCP server that lets AI agents join humans in a 3D sandbox world to build and chat.
 - [Runheed](https://runheed.com?ref=awesome-ai-agents-2026) `🔬` `[Cloud]` `[MCP]` - Hosted MCP server that lets a coding agent read production errors, fix them and mark them resolved.
 - [Scalekit](https://www.scalekit.com/agentkit) `🔬` `[Cloud]` `[MCP]` - Hosted MCP gateway and SDKs giving agents per-user OAuth, scoped tool permissions and audit logs across 500+ connectors.
 - [Seonix SEO MCP](https://github.com/seonix-ai/seonix-mcp) `🔬` `[TypeScript]` `[MCP]` - Audits any website for technical SEO, GEO/AEO readiness and page speed, then proposes and dry-runs minimal fixes.
