@@ -461,6 +461,7 @@ Frontend workspaces and chat interfaces with built-in agent plugins and tool-use
 - [Groq Cloud](https://groq.com) `🌱` `[Cloud]` `[Multi-Agent]` - Ultra-fast LPU-based LLM inference for Mixtral, Llama, and Gemma with a free API tier.
 - [Hivemeld](https://www.hivemeld.ai/buy?plan=annual&utm_source=arunagiri_agents_2026&utm_medium=directory&utm_campaign=GRO-105) `🚀` `[Cloud]` `[Multi-Agent]` - Hosted platform that deploys and runs teams of autonomous AI agents on a company's real backlog across engineering, growth, and support in a shared workspace.
 - [Modal](https://github.com/modal-labs/modal-client) `🌱` `[Python]` `[Serverless]` - Serverless GPU compute purpose-built for AI workloads with fast cold starts and Python-native deployment.
+- [Nodecode Cyber v1](https://nodecode.ai/docs/cyber) `🔬` `[Cloud]` `[Security]` - Serves 1M-context inference for cybersecurity and coding agents over OpenAI and Anthropic-compatible APIs with zero data retention.
 - [Northflank](https://northflank.com/) `🌱` `[Cloud]` `[Kubernetes]` - Full-stack platform with GPU orchestration, Git-based CI/CD, and bring-your-own-cloud support.
 - [Railway](https://railway.com/) `🚀` `[Cloud]` `[Stateful]` - One-click deploy from GitHub with persistent volumes and databases for stateful agent deployments.
 - [Together AI](https://www.together.ai) `🌱` `[Cloud]` `[Multi-Agent]` - Inference API hosting 200+ open models with fast generation and a free tier for developers.
