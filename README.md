@@ -328,6 +328,7 @@ Sandboxes, web scrapers, browser automation, and networking layers that agents d
 - [AgentDock](https://github.com/agentdock/agentdock) `🚀` `[Python]` `[Docker]` - Framework for building and deploying production-ready AI agents with composable node architecture.
 - [agent-qa](https://github.com/vostride/agent-qa) `🌱` `[TypeScript]` `[Testing]` - Runs natural-language web and mobile tests with persistent memory and UI-change adaptation.
 - [AgentSandboxes](https://agentsandboxes.fyi) `🔬` `[Cloud]` `[MCP]` - A free index of cloud sandboxes for AI agents with source-linked specs, a REST API and an MCP endpoint.
+- [Archcore](https://github.com/archcore-ai/archcore) `🔬` `[Go]` `[MCP]` - Git-native context engineering and spec-driven development for AI coding agents.
 - [Arcmira](https://arcmira.com) `🔬` `[Cloud]` `[MCP]` - Search indexed YouTube transcripts for timestamped passages, speaker appearances, entity mentions, sponsors and recommendations.
 - [codex-profiles](https://github.com/Ducksss/codex-profiles) `🚀` `[Python]` `[OpenAI]` - Bash CLI for switching OpenAI Codex CLI and Desktop profiles with isolated CODEX_HOME directories.
 - [Cohesivity](https://cohesivity.ai?ref=gh-awesome-ai-agents-2026) `🔬` `[Cloud]` `[MCP]` - Headless backend for AI agents with databases, hosting, storage, and 15+ services via API and MCP, no API keys or signups required to get started.
