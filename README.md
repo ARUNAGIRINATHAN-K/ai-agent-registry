@@ -431,6 +431,7 @@ Sandboxes, web scrapers, browser automation, and networking layers that agents d
 - [Future AGI](https://github.com/future-agi/future-agi) `🌱` `[Python]` `[Self-Hosted]` - Self-hostable end-to-end agent engineering platform with tracing, evals, guardrails, and gateway.
 - [sofagent](https://github.com/KongFangXun/sofagent) `🔬` `[TypeScript]` `[Security]` - Commit-time audit harness that blocks credential leaks and out-of-scope file changes before they land, with 28 rules and HMAC-chained audit logs.
 - [SUNGLASSES](https://github.com/sunglasses-dev/sunglasses) `🔬` `[Python]` `[MCP]` - Scans text and files locally for prompt injection, credential leaks and data exfiltration with 1,554 patterns.
+- [traceroot](https://github.com/traceroot-ai/traceroot) `🌱` `[TypeScript]` `[Observability]` - Open-source platform that continuously improves AI agents by tracing runs, checking traces with LLM-judge detectors, and grouping repeated failures.
 
 ## Agent Interfaces and UIs
 
