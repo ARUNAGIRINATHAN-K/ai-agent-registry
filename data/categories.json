@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T14:48:10.611Z",
+  "generatedAt": "2026-12-19T03:16:37.370Z",
   "source": "README.md",
-  "totalCategories": 32,
+  "totalCategories": 33,
   "categories": [
     {
       "name": "Orchestration Frameworks",
@@ -36,7 +36,7 @@
     {
       "name": "Agent Tooling and Infrastructure",
       "slug": "agent-tooling-and-infrastructure",
-      "count": 34
+      "count": 38
     },
     {
       "name": "Low and No-Code Builders",
@@ -51,7 +51,7 @@
     {
       "name": "Safety Guardrails and Observability",
       "slug": "safety-guardrails-and-observability",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Agent Interfaces and UIs",
@@ -69,9 +69,14 @@
       "count": 10
     },
     {
+      "name": "Agent Testing & Debugging",
+      "slug": "agent-testing-debugging",
+      "count": 1
+    },
+    {
       "name": "Industry-Specific Agents",
       "slug": "industry-specific-agents",
-      "count": 21
+      "count": 24
     },
     {
       "name": "Learning Resources",
@@ -81,7 +86,7 @@
     {
       "name": "Agent Communication",
       "slug": "agent-communication",
-      "count": 14
+      "count": 17
     },
     {
       "name": "Data Pipeline and Workflow",
@@ -96,12 +101,12 @@
     {
       "name": "Creative AI Agents",
       "slug": "creative-ai-agents",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Customer Support and CRM Agents",
       "slug": "customer-support-and-crm-agents",
-      "count": 26
+      "count": 28
     },
     {
       "name": "Voice Agent Platforms",
@@ -111,7 +116,7 @@
     {
       "name": "Deep Research Agents",
       "slug": "deep-research-agents",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Prompt-to-App Builders",

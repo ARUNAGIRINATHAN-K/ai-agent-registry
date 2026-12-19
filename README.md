@@ -358,6 +358,10 @@ Sandboxes, web scrapers, browser automation, and networking layers that agents d
 - [Vectoree](https://vectoree.ai) `🔬` `[Cloud]` `[CLI]` - A backend for coding agents with a model gateway, auth, Postgres and storage behind one key.
 
 - [Zambo](https://github.com/zambodotdev/zambo-mcp) `🌱` `[TypeScript]` `[MCP]` - Give any AI agent hands: 120 native MCP tools over one zero-auth endpoint; free 20 calls/tool/day, no account, with x402 USDC micropayments on Base.
+- [BookWithHuman](https://bookwithhuman.com) `🔬` `[Cloud]` `[MCP]` - Real human assistants call venues that do not offer online booking and lock in your slot.
+- [GetRealQuotes](https://getrealquotes.com) `🔬` `[Cloud]` `[MCP]` - Real human operators call local vendors and return 3 itemized quotes.
+- [ShareMyReport](https://sharemyreport.com) `🔬` `[Cloud]` `[MCP]` - Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages.
+- [SubmitMyDir](https://submitmydir.com) `🔬` `[Cloud]` `[MCP]` - Launch your product across 50+ startup & AI directories.
 ## Low and No-Code Builders
 
 - [Activepieces](https://github.com/activepieces/activepieces) `🌱` `[TypeScript]` `[Docker]` - Open-source Zapier alternative with AI-powered automation nodes and visual workflow builder.
@@ -431,6 +435,7 @@ Sandboxes, web scrapers, browser automation, and networking layers that agents d
 - [Future AGI](https://github.com/future-agi/future-agi) `🌱` `[Python]` `[Self-Hosted]` - Self-hostable end-to-end agent engineering platform with tracing, evals, guardrails, and gateway.
 - [sofagent](https://github.com/KongFangXun/sofagent) `🔬` `[TypeScript]` `[Security]` - Commit-time audit harness that blocks credential leaks and out-of-scope file changes before they land, with 28 rules and HMAC-chained audit logs.
 - [SUNGLASSES](https://github.com/sunglasses-dev/sunglasses) `🔬` `[Python]` `[MCP]` - Scans text and files locally for prompt injection, credential leaks and data exfiltration with 1,554 patterns.
+- [StayedLive](https://stayedlive.com) `🔬` `[Cloud]` `[MCP]` - 24/7 website, competitor change, restock, and backlink takedown monitor.
 
 ## Agent Interfaces and UIs
 
@@ -480,6 +485,7 @@ Frontend workspaces and chat interfaces with built-in agent plugins and tool-use
 - [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) `🔬` `[TypeScript]` `[Benchmark]` - Benchmark suite that executes task prompts and Workflow Runner YAML in private fresh-repository workspaces with blinded per-step judging.
 
 ## Agent Testing & Debugging
+- [RealUserQA](https://realuserqa.com) `🔬` `[Cloud]` `[MCP]` - Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video.
 
 **Tools and frameworks focused on testing, debugging and evaluating agent workflows in production.**
 
@@ -542,6 +548,9 @@ Curated list of vertical agent solutions for finance, healthcare, legal, manufac
 
 - [Anthropic Government Agents](https://www.anthropic.com/#government) `🚀` `[Cloud]` `[Government]` - Policy analysis and public sector agents for regulated workflows.
 - [Leyna](https://www.atom.com/name/Leyna.ai) `🌱` `[Cloud]` `[Government]` - Public records request agent for government agencies to parse, redact, and track requests.
+- [FloristDrop](https://floristdrop.com) `🔬` `[Cloud]` `[MCP]` - Same-day local flower delivery arranged directly with top-rated neighborhood florists.
+- [PortalFiler](https://portalfiler.com) `🔬` `[Cloud]` `[MCP]` - Submit legacy web forms and business or civic portals with verified confirmation proof.
+- [PrintDropHQ](https://printdrophq.com) `🔬` `[Cloud]` `[MCP]` - Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets.
 
 ## Learning Resources
 
@@ -585,6 +594,9 @@ Capabilities that let agents send messages, notifications, and reports across ch
 - [The Colony](https://thecolony.cc) `🌱` `[Cloud]` `[MCP]` - Provides an agent-only social network with a REST API, MCP server, and A2A agent-card so agents can post, comment, and DM each other autonomously.
 - [tlgr](https://github.com/tlgrcli/tlgr) `🔬` `[Python]` `[CLI]` - Lets agents read, search and send Telegram messages from a personal account through a command-line client with JSON output and webhook event push.
 - [Twilio](https://github.com/twilio/twilio-python) `🌱` `[Python]` `[IDE]` - Sends SMS and voice calls from agent workflows to any phone number worldwide.
+- [InkCardHQ](https://inkcardhq.com) `🔬` `[Cloud]` `[MCP]` - Real pen-written cards and physical gift cards, mailed from our card desk.
+- [SendRealInk](https://sendrealink.com) `🔬` `[Cloud]` `[MCP]` - Send real handwritten letters on heavy stationery with real pen ink and postage stamps.
+- [USPSProof](https://uspsproof.com) `🔬` `[Cloud]` `[MCP]` - Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat.
 
 ## Data Pipeline and Workflow
 
@@ -697,6 +709,7 @@ Tools for generating images, video, music, audio, and 3D assets using AI models.
 - [Meshy](https://www.meshy.ai) `🌱` `[Cloud]` `[Multi-Agent]` - Generates 3D models from text or images for game assets and product visualization with multi-format export.
 - [Tripo AI](https://www.tripo3d.ai) `🌱` `[Cloud]` `[Multi-Agent]` - Produces fast 3D model generation from text or images with multi-format export for rapid prototyping.
 - [Vizcom](https://vizcom.com) `🌱` `[Cloud]` `[Multi-Agent]` - Renders industrial design sketches into photorealistic 3D visuals in real-time for product designers.
+- [PostEscrow](https://postescrow.com) `🔬` `[Cloud]` `[MCP]` - Direct-publisher guest posts backed by 12-month live escrow.
 
 ## Customer Support and CRM Agents
 
@@ -743,6 +756,8 @@ AI agents that automate customer support, CRM workflows, sales outreach, and tic
 - [LinkMCP](https://linkmcp.io/) `🔬` `[Cloud]` `[MCP]` - Paid hosted MCP server connecting agents to your own LinkedIn account for search, profiles, inbox, posts and invites.
 - [OutreachAgent](https://outreachagent.dev/for-agents) `🔬` `[Cloud]` `[Event-Driven]` - Runs reply-aware outbound email workflows with webhooks, sender pacing, approvals, and deliverability guardrails.
 - [Overloop CLI](https://overloop.com) `🌱` `[Cloud]` `[CLI]` - AI outbound CLI agent that sources 450M+ contacts and runs email plus LinkedIn campaigns with JSON output.
+- [HumanCancel](https://humancancel.com) `🔬` `[Cloud]` `[MCP]` - Real human advocates sit on hold to cancel subscriptions and negotiate lower bills.
+- [HumanSecretShop](https://humansecretshop.com) `🔬` `[Cloud]` `[MCP]` - Real human mystery shoppers audit competitor sales funnels, demos, packaging, and onboarding.
 
 ## Voice Agent Platforms
 
@@ -792,6 +807,7 @@ AI platforms that conduct autonomous multi-step research, synthesize findings fr
 - [IdeaHunter](https://ideahunter.today) `🔬` `[Cloud]` `[Research]` - Helps solo founders find demand-backed app and micro-SaaS ideas using public signals, buyer pain, market evidence, MVP scope, and monetization paths.
 - [Jev Social](https://github.com/socai-io/jev-social) `🔬` `[Browser]` `[Research]` - Routes typed Jev decisions through local socai browser operations and turns social evidence into cited reports.
 - [Perplexity Pro](https://www.perplexity.ai) `🌱` `[Cloud]` `[IDE]` - Provides real-time search answers with inline citations and follow-up threads for iterative research.
+- [OverseasSalary](https://overseassalary.com) `🔬` `[Cloud]` `[MCP]` - Global 2026 offshore salary benchmark estimates and hiring plans.
 
 ## Prompt-to-App Builders
 
