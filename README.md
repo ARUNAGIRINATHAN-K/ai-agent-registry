@@ -344,6 +344,7 @@ Sandboxes, web scrapers, browser automation, and networking layers that agents d
 - [Loadout](https://loadout-blush.vercel.app) `🔬` `[TypeScript]` `[IDE]` - Free version-pinned AI coding rule packs for Cursor, Claude Code, Copilot, and AGENTS.md so agents stop inventing outdated APIs.
 - [Marker](https://github.com/datalab-to/marker) `🌱` `[Python]` `[CLI]` - Converts PDF documents to markdown with high accuracy for tables, equations, and figures.
 - [Notte](https://github.com/nottelabs/notte) `🚀` `[Python]` `[Pipeline]` - Browser automation engine optimized for production AI pipelines.
+- [oxid](https://github.com/ops0-ai/oxid) `🔬` `[Rust]` `[CLI]` - Applies Terraform and OpenTofu configs with per-resource locks, stale-plan refusal and run history recording which agent applied what.
 - [Pilot Protocol](https://github.com/pilot-protocol/pilotprotocol) `🌱` `[Go]` `[Multi-Agent]` - Networking stack for distributed agent systems with encrypted tunnels.
 - [Playwright](https://github.com/microsoft/playwright) `🌱` `[TypeScript]` `[Testing]` - Automates Chromium, Firefox, and WebKit browsers with a single cross-language API for agent-driven testing.
 - [SandBase CLI](https://github.com/sandbaseai/cli) `🔬` `[TypeScript]` `[MCP]` - Connects coding agents to 2,000+ AI models through one onboarding command.
