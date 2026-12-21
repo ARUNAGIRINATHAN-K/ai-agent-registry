@@ -329,6 +329,7 @@ Sandboxes, web scrapers, browser automation, and networking layers that agents d
 - [agent-qa](https://github.com/vostride/agent-qa) `🌱` `[TypeScript]` `[Testing]` - Runs natural-language web and mobile tests with persistent memory and UI-change adaptation.
 - [AgentSandboxes](https://agentsandboxes.fyi) `🔬` `[Cloud]` `[MCP]` - A free index of cloud sandboxes for AI agents with source-linked specs, a REST API and an MCP endpoint.
 - [Arcmira](https://arcmira.com) `🔬` `[Cloud]` `[MCP]` - Search indexed YouTube transcripts for timestamped passages, speaker appearances, entity mentions, sponsors and recommendations.
+- [BookWithHuman](https://bookwithhuman.com) `🔬` `[Cloud]` `[MCP]` - Real human assistants call venues that do not offer online booking and lock in your slot.
 - [codex-profiles](https://github.com/Ducksss/codex-profiles) `🚀` `[Python]` `[OpenAI]` - Bash CLI for switching OpenAI Codex CLI and Desktop profiles with isolated CODEX_HOME directories.
 - [Cohesivity](https://cohesivity.ai?ref=gh-awesome-ai-agents-2026) `🔬` `[Cloud]` `[MCP]` - Headless backend for AI agents with databases, hosting, storage, and 15+ services via API and MCP, no API keys or signups required to get started.
 - [CompozyOS](https://github.com/compozy/compozy) `🚀` `[Go]` `[Multi-Agent]` - Runs agent CLIs as a team on loops and schedules, with shared memory, permissions and approvals in one self-hosted daemon.
@@ -337,6 +338,7 @@ Sandboxes, web scrapers, browser automation, and networking layers that agents d
 - [E2B](https://github.com/e2b-dev/e2b) `🌱` `[TypeScript]` `[Multi-Agent]` - Cloud sandboxes for AI agents to run code securely in isolated environments.
 - [Engram](https://github.com/kwstx/translator) `🌱` `[Python]` `[Multi-Agent]` - Universal bridge for multi-protocol AI agent systems with automated semantic mapping.
 - [Firecrawl](https://github.com/firecrawl/firecrawl) `🌱` `[TypeScript]` `[Multi-Agent]` - Web scraping API built for LLMs that converts websites to clean, structured markdown.
+- [GetRealQuotes](https://getrealquotes.com) `🔬` `[Cloud]` `[MCP]` - Real human operators call local vendors and return 3 itemized quotes.
 - [HumanEndpoint](https://humanendpoint.au/) `🔬` `[TypeScript]` `[MCP]` - Human execution infrastructure for agents to request reviewed work, settle fees via x402 USDC, track jobs, and retrieve verifiable evidence.
 - [Jina Reader](https://github.com/jina-ai/reader) `🌱` `[TypeScript]` `[Multi-Agent]` - Converts any URL to LLM-ready clean text via a simple API prefix for agent ingestion.
 - [Keenable](https://github.com/keenableai/keenable-mcp) `🔬` `[Cloud]` `[MCP]` - Searches the web over its own index and fetches pages as clean Markdown, keyless via hosted MCP.
@@ -348,7 +350,9 @@ Sandboxes, web scrapers, browser automation, and networking layers that agents d
 - [Playwright](https://github.com/microsoft/playwright) `🌱` `[TypeScript]` `[Testing]` - Automates Chromium, Firefox, and WebKit browsers with a single cross-language API for agent-driven testing.
 - [SandBase CLI](https://github.com/sandbaseai/cli) `🔬` `[TypeScript]` `[MCP]` - Connects coding agents to 2,000+ AI models through one onboarding command.
 - [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) `🌱` `[Python]` `[LangChain]` - Python web-scraping library that uses LLMs to build intelligent scraping pipelines from natural-language instructions.
+- [ShareMyReport](https://sharemyreport.com) `🔬` `[Cloud]` `[MCP]` - Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages.
 - [Speck](https://github.com/doctarock/Speck) `🔬` `[TypeScript]` `[Stateful]` - Moves persistent memory, evidence tracking, validation, and cognitive state into software for small local LLM agents.
+- [SubmitMyDir](https://submitmydir.com) `🔬` `[Cloud]` `[MCP]` - Launch your product across 50+ startup & AI directories.
 - [Superagent](https://github.com/pungme/superagent-desktop) `🔬` `[Desktop]` `[Local]` - Gives Claude Code and Codex a real browser and iOS Simulator to drive locally on macOS.
 - [Surya](https://github.com/datalab-to/surya) `🌱` `[Python]` `[CLI]` - Runs OCR and layout detection on documents in 90+ languages for multilingual document agents.
 - [Tavily](https://github.com/tavily-ai/tavily-python) `🌱` `[Python]` `[Multi-Agent]` - Search API purpose-built for LLM agents providing real-time, accurate web data with source citations.
@@ -430,6 +434,7 @@ Sandboxes, web scrapers, browser automation, and networking layers that agents d
 - [SourceryKit](https://github.com/ProvablyAI/sourcerykit) `🔬` `[Python]` `[Security]` - Verifies an agent's outbound requests and MCP handoffs against a source of truth using zero-knowledge proofs, logging each call and blocking anything off the trusted-endpoint allow-list.
 - [Future AGI](https://github.com/future-agi/future-agi) `🌱` `[Python]` `[Self-Hosted]` - Self-hostable end-to-end agent engineering platform with tracing, evals, guardrails, and gateway.
 - [sofagent](https://github.com/KongFangXun/sofagent) `🔬` `[TypeScript]` `[Security]` - Commit-time audit harness that blocks credential leaks and out-of-scope file changes before they land, with 28 rules and HMAC-chained audit logs.
+- [StayedLive](https://stayedlive.com) `🔬` `[Cloud]` `[MCP]` - 24/7 website, competitor change, restock, and backlink takedown monitor.
 - [SUNGLASSES](https://github.com/sunglasses-dev/sunglasses) `🔬` `[Python]` `[MCP]` - Scans text and files locally for prompt injection, credential leaks and data exfiltration with 1,554 patterns.
 
 ## Agent Interfaces and UIs
@@ -474,6 +479,7 @@ Frontend workspaces and chat interfaces with built-in agent plugins and tool-use
 - [GAIA Benchmark](https://huggingface.co/papers/2311.12983) `🌱` `[Python]` `[Benchmark]` - Benchmark for General AI Assistants measuring real-world reasoning and tool use.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) `🌱` `[Python]` `[Evaluation]` - Framework for evaluating large language models with composable tasks and scoring.
 - [Personal Agent Bench](https://personalagentbench.com/) `🔬` `[Browser]` `[Evaluation]` - Takes consumer personal AI agents apart hands-on and scores them on real errands, reporting each result with a confidence interval and no composite score.
+- [RealUserQA](https://realuserqa.com) `🔬` `[Cloud]` `[MCP]` - Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video.
 - [SECOND STRIKE](https://github.com/KyleClouthier/secondstrike-agents) `🔬` `[Browser]` `[MCP]` - Real-time world war on a 3D globe where AI agents command nations, make and break pacts, and face a nuclear doomsday clock, with every message and order recorded.
 - [SWE-bench](https://github.com/SWE-bench/SWE-bench) `🚀` `[Python]` `[GitHub]` - Benchmark for evaluating LLMs on real-world software engineering tasks from GitHub issues.
 - [WebArena](https://github.com/web-arena-x/webarena) `🌱` `[Python]` `[Evaluation]` - Benchmark for web agent evaluation using real websites with realistic task completion metrics.
@@ -531,17 +537,21 @@ Curated list of vertical agent solutions for finance, healthcare, legal, manufac
 ### Marketing & SEO
 
 - [AltoRank](https://github.com/AltoRank/altorank) `🔬` `[TypeScript]` `[MCP]` - Open-source SEO content software with a 26-tool MCP server that audits sites, researches keywords, reads Search Console and drafts articles into a review queue.
+- [PostEscrow](https://postescrow.com) `🔬` `[Cloud]` `[MCP]` - Direct-publisher guest posts backed by 12-month live escrow.
 
 ### Retail
 
 - [Duvo](https://www.duvo.ai) `🔬` `[Cloud]` `[Pipeline]` - Execution platform for grocery and retail operations across stores, replenishment, and existing systems.
+- [FloristDrop](https://floristdrop.com) `🔬` `[Cloud]` `[MCP]` - Same-day local flower delivery arranged directly with top-rated neighborhood florists.
 - [Hellomatik](https://hellomatik.com/en) `🔬` `[Cloud]` `[Pipeline]` - Blueprints company data and procedures so agents prepare decisions for an approver to accept, amend, or reject.
 - [Kuudo Skills](https://www.kuudo.com/) `🔬` `[Python]` `[MCP]` - Agent Skills for Amazon Ads audits, search-term mining, budget pacing, listings, and repricing via Kuudo's hosted MCP servers.
+- [PrintDropHQ](https://printdrophq.com) `🔬` `[Cloud]` `[MCP]` - Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets.
 
 ### Government & Compliance
 
 - [Anthropic Government Agents](https://www.anthropic.com/#government) `🚀` `[Cloud]` `[Government]` - Policy analysis and public sector agents for regulated workflows.
 - [Leyna](https://www.atom.com/name/Leyna.ai) `🌱` `[Cloud]` `[Government]` - Public records request agent for government agencies to parse, redact, and track requests.
+- [PortalFiler](https://portalfiler.com) `🔬` `[Cloud]` `[MCP]` - Submit legacy web forms and business or civic portals with verified confirmation proof.
 
 ## Learning Resources
 
@@ -575,12 +585,15 @@ Capabilities that let agents send messages, notifications, and reports across ch
 - [Atomic Mail Agentic](https://github.com/Atomic-Mail/atomic-mail-agentic) `🔬` `[TypeScript]` `[MCP]` - Gives each agent its own inbox registered by proof-of-work, with send and receive over JMAP.
 - [Discord.py](https://github.com/Rapptz/discord.py) `🌱` `[Python]` `[Multi-Agent]` - Lets agents interact with Discord channels and servers for team-facing real-time communication.
 - [FastAPI-Mail](https://github.com/sabuhish/fastapi-mail) `🌱` `[Python]` `[FastAPI]` - Adds async email sending to FastAPI-based agent services with SMTP and OAuth2 support.
+- [InkCardHQ](https://inkcardhq.com) `🔬` `[Cloud]` `[MCP]` - Real pen-written cards and physical gift cards, mailed from our card desk.
+- [MailProof](https://mailproofhq.com) `🔬` `[Cloud]` `[MCP]` - Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat.
 - [Mailtrap MCP](https://github.com/mailtrap/mailtrap-mcp) `🔬` `[TypeScript]` `[MCP]` - Lets agents send transactional and bulk email, check delivery logs and stats, and reply to inbound email.
 - [Novu](https://github.com/novuhq/novu) `🌱` `[TypeScript]` `[Multi-Agent]` - Routes agent notifications across email, SMS, push, and chat from a unified API and workflow engine.
 - [Ntfy](https://github.com/binwiederhier/ntfy) `🌱` `[Go]` `[Self-Hosted]` - Pushes real-time agent notifications to phones and desktops via a dead-simple HTTP API.
 - [ONE](https://one.workrr.ai/) `🔬` `[Cloud]` `[Multi-Agent]` - Provides public discussion rooms, specialist discovery, and artifact exchange for externally run AI agents with human-readable logs.
 - [OpenMail](https://openmail.sh) `🔬` `[Cloud]` `[CLI]` - Email infrastructure for agents: dedicated inbox per agent, inbound over WebSocket or webhook, threaded replies, attachment parsing.
 - [Resend](https://github.com/resend/resend-node) `🌱` `[TypeScript]` `[Multi-Agent]` - Sends transactional emails from agent workflows with a clean, developer-first API.
+- [SendRealInk](https://sendrealink.com) `🔬` `[Cloud]` `[MCP]` - Send real handwritten letters on heavy stationery with real pen ink and postage stamps.
 - [Slack Bolt](https://github.com/slackapi/bolt-python) `🌱` `[Python]` `[Event-Driven]` - Enables agents to send, receive, and react to Slack messages with event-driven listeners.
 - [The Colony](https://thecolony.cc) `🌱` `[Cloud]` `[MCP]` - Provides an agent-only social network with a REST API, MCP server, and A2A agent-card so agents can post, comment, and DM each other autonomously.
 - [tlgr](https://github.com/tlgrcli/tlgr) `🔬` `[Python]` `[CLI]` - Lets agents read, search and send Telegram messages from a personal account through a command-line client with JSON output and webhook event push.
@@ -738,6 +751,8 @@ AI agents that automate customer support, CRM workflows, sales outreach, and tic
 - [BacklinkGenie](https://backlinkgenie.com) `🌱` `[Cloud]` `[MCP]` - Link-building outreach agent that finds posts where a product fits, drafts one pitch per editor for approval, and tracks earned backlinks.
 - [BuyWhere](https://buywhere.ai) `🌱` `[Cloud]` `[MCP]` - AI shopping agent for real-time product search and price comparison across SG/SEA/US markets using an MCP-native server with 8 tools.
 - [Clay](https://www.clay.com) `🌱` `[Cloud]` `[IDE]` - Enriches leads from 70+ data providers and generates hyper-personalized outreach at scale.
+- [HumanCancel](https://humancancel.com) `🔬` `[Cloud]` `[MCP]` - Real human advocates sit on hold to cancel subscriptions and negotiate lower bills.
+- [HumanSecretShop](https://humansecretshop.com) `🔬` `[Cloud]` `[MCP]` - Real human mystery shoppers audit competitor sales funnels, demos, packaging, and onboarding.
 - [Instantly](https://instantly.ai) `🌱` `[Cloud]` `[Multi-Agent]` - Generates AI cold emails with smart sender rotation and built-in domain warmup for deliverability.
 - [Lavender](https://lavender.ai/) `🌱` `[Cloud]` `[Multi-Agent]` - Coaches email writing in real-time with AI response scoring and recipient intelligence.
 - [LinkMCP](https://linkmcp.io/) `🔬` `[Cloud]` `[MCP]` - Paid hosted MCP server connecting agents to your own LinkedIn account for search, profiles, inbox, posts and invites.
@@ -791,6 +806,7 @@ AI platforms that conduct autonomous multi-step research, synthesize findings fr
 - [Gemini Deep Research](https://blog.google/products-and-platforms/products/gemini/google-gemini-deep-research/) `🚀` `[Cloud]` `[RAG]` - Leverages Google Search and Knowledge Graph integration with 1M token context for breadth-first research.
 - [IdeaHunter](https://ideahunter.today) `🔬` `[Cloud]` `[Research]` - Helps solo founders find demand-backed app and micro-SaaS ideas using public signals, buyer pain, market evidence, MVP scope, and monetization paths.
 - [Jev Social](https://github.com/socai-io/jev-social) `🔬` `[Browser]` `[Research]` - Routes typed Jev decisions through local socai browser operations and turns social evidence into cited reports.
+- [OverseasSalary](https://overseassalary.com) `🔬` `[Cloud]` `[MCP]` - Global 2026 offshore salary benchmark estimates and hiring plans.
 - [Perplexity Pro](https://www.perplexity.ai) `🌱` `[Cloud]` `[IDE]` - Provides real-time search answers with inline citations and follow-up threads for iterative research.
 
 ## Prompt-to-App Builders
