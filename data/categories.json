@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:48:10.611Z",
+  "generatedAt": "2026-12-21T17:37:52.935Z",
   "source": "README.md",
   "totalCategories": 32,
   "categories": [
@@ -36,7 +36,7 @@
     {
       "name": "Agent Tooling and Infrastructure",
       "slug": "agent-tooling-and-infrastructure",
-      "count": 34
+      "count": 35
     },
     {
       "name": "Low and No-Code Builders",
