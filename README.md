@@ -337,6 +337,7 @@ Sandboxes, web scrapers, browser automation, and networking layers that agents d
 - [E2B](https://github.com/e2b-dev/e2b) `🌱` `[TypeScript]` `[Multi-Agent]` - Cloud sandboxes for AI agents to run code securely in isolated environments.
 - [Engram](https://github.com/kwstx/translator) `🌱` `[Python]` `[Multi-Agent]` - Universal bridge for multi-protocol AI agent systems with automated semantic mapping.
 - [Firecrawl](https://github.com/firecrawl/firecrawl) `🌱` `[TypeScript]` `[Multi-Agent]` - Web scraping API built for LLMs that converts websites to clean, structured markdown.
+- [Hire Overseas](https://www.hireoverseas.com) `🔬` `[Cloud]` `[MCP]` - Keyless remote MCP server (`https://api.hireoverseas.com/mcp`) to search 78,000+ vetted remote professionals across the Philippines, LATAM, and Africa, benchmark salaries, calculate savings, and request intros.
 - [HumanEndpoint](https://humanendpoint.au/) `🔬` `[TypeScript]` `[MCP]` - Human execution infrastructure for agents to request reviewed work, settle fees via x402 USDC, track jobs, and retrieve verifiable evidence.
 - [Jina Reader](https://github.com/jina-ai/reader) `🌱` `[TypeScript]` `[Multi-Agent]` - Converts any URL to LLM-ready clean text via a simple API prefix for agent ingestion.
 - [Keenable](https://github.com/keenableai/keenable-mcp) `🔬` `[Cloud]` `[MCP]` - Searches the web over its own index and fetches pages as clean Markdown, keyless via hosted MCP.
