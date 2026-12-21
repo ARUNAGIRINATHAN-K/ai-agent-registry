@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:37:52.935Z",
+  "generatedAt": "2026-12-21T17:37:58.637Z",
   "source": "README.md",
   "totalResources": 556,
   "resources": [
@@ -3907,8 +3907,8 @@
       "url": "https://www.hireoverseas.com",
       "category": "Agent Tooling and Infrastructure",
       "categorySlug": "agent-tooling-and-infrastructure",
-      "tier": "growing",
-      "tierBadge": "🌱",
+      "tier": "emerging",
+      "tierBadge": "🔬",
       "language": "Cloud",
       "tags": [
         "Cloud",
