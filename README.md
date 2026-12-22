@@ -764,6 +764,7 @@ Platforms for building, deploying, and scaling voice-based AI agents across call
 - [Genaya](https://www.genaya.com) `🔬` `[Cloud]` `[Voice]` - Answers calls, texts and chats as an AI receptionist for service businesses, with scheduling, CRM and invoicing.
 - [HeyGen](https://www.heygen.com) `🌱` `[Cloud]` `[IDE]` - Creates AI talking avatars with voice cloning and lip-sync for video-based agent interactions.
 - [Hermes](https://www.buildwithhermes.com) `🌱` `[Cloud]` `[Voice]` - White-label voice agent platform for agencies, bundling telephony, CRM, campaign orchestration, and usage billing so one team can run agents for many client brands.
+- [Inducive](https://inducive.ai) `🔬` `[Cloud]` `[Voice]` - AI receptionist for small businesses that answers missed calls, texts back leads and automates follow-up.
 - [PlaceCall](https://voygr.tech/placecall/) `🔬` `[Cloud]` `[MCP]` - Places outbound phone calls to US businesses for AI agents over MCP or REST, returning outcome and transcript.
 - [PolyAI](https://poly.ai/) `🚀` `[Cloud]` `[Voice]` - Enterprise voice AI platform for natural multi-turn conversations with high-volume call handling.
 - [Retell AI](https://www.retellai.com) `🌱` `[Cloud]` `[Voice]` - Builds human-like voice agents with multi-language telephony support and low-latency responses.
