@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:39:12.158Z",
+  "generatedAt": "2026-12-24T11:50:50.620Z",
   "source": "README.md",
   "totalResources": 555,
   "resources": [
@@ -3894,7 +3894,7 @@
         "TypeScript",
         "MCP"
       ],
-      "description": "Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor turning websites into clean Markdown or structured data, paired with data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/developer) and hosted Keyless MCP (`https://mcp.firecrawl.dev/v2/mcp`).",
+      "description": "Open-source web data API (Search, Scrape, Parse, Crawl, Map, Interact, Agent, Monitor) turning sites into clean Markdown or structured data, with Firecrawl Alexandria data providers and hosted Keyless MCP.",
       "isGitHub": true,
       "githubRepo": "firecrawl/firecrawl",
       "source": "README.md",
