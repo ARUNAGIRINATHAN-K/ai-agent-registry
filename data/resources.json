@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:48:10.611Z",
+  "generatedAt": "2026-12-24T11:39:12.158Z",
   "source": "README.md",
   "totalResources": 555,
   "resources": [
@@ -3892,9 +3892,9 @@
       "language": "TypeScript",
       "tags": [
         "TypeScript",
-        "Multi-Agent"
+        "MCP"
       ],
-      "description": "Web scraping API built for LLMs that converts websites to clean, structured markdown.",
+      "description": "Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor turning websites into clean Markdown or structured data, paired with data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/developer) and hosted Keyless MCP (`https://mcp.firecrawl.dev/v2/mcp`).",
       "isGitHub": true,
       "githubRepo": "firecrawl/firecrawl",
       "source": "README.md",
