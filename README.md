@@ -293,6 +293,7 @@ The protocol layer that enables agents to discover tools, communicate with each 
 - [Zapier MCP Server](https://zapier.com/mcp) `🌱` `[Cloud]` `[MCP]` - Connect agents to 7,000+ app integrations via MCP, powered by Zapier's automation platform.
 - [zero-api-key-web-search](https://github.com/wd041216-bit/zero-api-key-web-search) `🌱` `[Python]` `[MCP]` - Free web search toolkit for AI agents with no API keys, MCP server support.
 - [Zambo](https://github.com/zambodotdev/zambo-mcp) `🌱` `[TypeScript]` `[MCP]` - Open-source MCP server: 120 native execution tools across 17 products, MIT licensed. Free 20 calls/tool/day, no account.
+- [Zipline](https://zipline.fast/docs/mcp) `🔬` `[Cloud]` `[MCP]` - Hosted MCP server for Zipline's GitHub Actions runners that lets agents read logs, rerun jobs and check costs.
 
 ## Browser and Computer Use Agents
 
