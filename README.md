@@ -531,6 +531,7 @@ Curated list of vertical agent solutions for finance, healthcare, legal, manufac
 ### Marketing & SEO
 
 - [AltoRank](https://github.com/AltoRank/altorank) `🔬` `[TypeScript]` `[MCP]` - Open-source SEO content software with a 26-tool MCP server that audits sites, researches keywords, reads Search Console and drafts articles into a review queue.
+- [Madison](https://github.com/zernio-dev/madison) `🔬` `[TypeScript]` `[Self-Hosted]` - Monitors Google Ads and Meta Ads accounts on a schedule, answers questions, and stages changes for human approval.
 
 ### Retail
 
