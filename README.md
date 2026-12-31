@@ -824,6 +824,7 @@ All-in-one AI platforms providing access to agents, tools, and models through co
 | Gemini     | 1M      | Deep Think, Gems, NotebookLM               |
 | Grok       | 131K    | Real-time X data, Grok Build               |
 
+- [Automatio](https://automatio.ai) `🔬` `[Cloud]` `[Research]` - Does research, uses a real browser, and writes and runs code from one chat.
 - [ChatGPT](https://chatgpt.com/) `🚀` `[Cloud]` `[OpenAI]` - General-purpose AI platform with GPTs, Deep Research, Canvas, and Agent Mode across the widest plugin ecosystem.
 - [Claude](https://claude.com/product/overview) `🚀` `[Cloud]` `[MCP]` - Reasoning-focused AI with Computer Use, MCP integration, and Chrome browsing for coding and long document analysis.
 - [Coze](https://www.coze.com) `🚀` `[Cloud]` `[No-Code]` - No-code agent builder with a marketplace of 100+ custom agents and plugin integrations.
